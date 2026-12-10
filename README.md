@@ -2,14 +2,14 @@
 **Software Developer | Java | DSA | Frontend Development | AI Enthusiast**
 
 Email Me 👉 ✉️ **ccmmnn2019@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-CHECK ME  👉🌐https://arpan-tech-portfolio.vercel.app/#reachinbox-study
+CHECK ME  👉🌐https://arpan-tech-portfolio.vercel.app/
 
 - 🔭 **I’m currently working on:** - HirePilot AI — an AI-powered placement preparation and career assistance platform featuring mock interviews, resume analysis, aptitude practice, coding assessments, and personalized learning.
 - 🌱 **I’m currently learning:**- Advanced Java, Spring Boot, Data Structures & Algorithms, SQL, and Backend Development.
 - 👯 **I’m looking to collaborate on:**  Open Source Projects, Java Applications, Web Development, and AI-based Projects.
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Java, Data Structures & Algorithms, SQL, Git, GitHub, and Problem Solving
-- 📫🌐 **How to reach me:** https://arpan-tech-portfolio.vercel.app/#reachinbox-study  & arpandey.dev
+- 📫🌐 **How to reach me:** https://arpan-tech-portfolio.vercel.app/  & arpandey.dev
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I enjoy turning ideas into real-world software and believe learning never stops.
 
